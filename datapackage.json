@@ -1,8 +1,8 @@
 {
   "name": "geo-nuts-administrative-boundaries",
-  "title": "European NUTS boundaries as GeoJSON at 1:60m",
+  "title": "European region boundaries (NUTS)",
+  "description": "Boundaries of Europe's statistical regions at three levels: 115 large regions, 299 middle-sized and 1,345 small ones across 38 countries, with Germany alone holding 400 of the small ones. From Eurostat, as GeoJSON for mapping regional statistics. Non-commercial use only, with the credit \"© EuroGeographics for the administrative boundaries\".",
   "version": "0.3.0",
-  "description": "Boundaries of the European NUTS regions (levels 1, 2 and 3, scale 1:60 million, EPSG:4326) as GeoJSON, rebuilt from the Eurostat GISCO files. The boundary data is restricted to non-commercial use and needs the credit \"© EuroGeographics for the administrative boundaries\"; see the README.",
   "repository": {
     "type": "git",
     "url": "git://github.com/datasets/geo-nuts-administrative-boundaries.git"
