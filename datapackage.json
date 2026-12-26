@@ -345,5 +345,68 @@
   "has_solutions": [
     "global-country-region-reference-data",
     "worldwide-postal-code-database"
+  ],
+  "views": [
+    {
+      "name": "map",
+      "title": "Europe's 299 middle-sized statistical regions, from Lapland to Andalusia",
+      "description": "Level 2 regions, 2024 edition, in 38 countries, including Türkiye and the western Balkans but not the UK. Overseas regions such as Guadeloupe are in the file but outside this map. © EuroGeographics for the administrative boundaries.",
+      "resources": [
+        "nuts-rg-60m-2024-4326-levl-2"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 560,
+        "projection": {
+          "type": "azimuthalEqualArea",
+          "rotate": [
+            -15,
+            -52
+          ],
+          "center": [
+            1,
+            1
+          ],
+          "scale": 800
+        },
+        "layer": [
+          {
+            "data": {
+              "url": "https://raw.githubusercontent.com/datasets/geo-nuts-administrative-boundaries/main/data/NUTS_RG_60M_2024_4326_LEVL_2.geojson",
+              "format": {
+                "type": "json",
+                "property": "features"
+              }
+            },
+            "mark": {
+              "type": "geoshape",
+              "fill": "#c9ced6",
+              "stroke": "#111827",
+              "strokeWidth": 0.5
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "properties.NAME_LATN",
+                  "type": "nominal",
+                  "title": "Region"
+                },
+                {
+                  "field": "properties.NUTS_ID",
+                  "type": "nominal",
+                  "title": "Code"
+                },
+                {
+                  "field": "properties.NAME_ENGL",
+                  "type": "nominal",
+                  "title": "Country"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
   ]
 }
