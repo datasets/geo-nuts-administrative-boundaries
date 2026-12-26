@@ -41,7 +41,7 @@ The country properties (`NAME_*`, `ISO3_CODE`, `SVRG_UN`, `CAPT` and the three `
 ### Known limitations
 
 * **Use is restricted.** GISCO allows these data to be used for non-commercial purposes only, and requires the credit "© EuroGeographics for the administrative boundaries" on any publication that uses them. See License.
-* `MOUNT_TYPE`, `URBN_TYPE` and `COAST_TYPE` are `null` for every region in the 2027 files, because GISCO has not filled them in yet. The 2024 files have them for most regions.
+* `MOUNT_TYPE`, `URBN_TYPE` and `COAST_TYPE` are `null` for every region in the 2027 files as GISCO published them. The 2024 files have them for most regions.
 * `NAME_FREN`, `NAME_GERM` and `CAPT` are `null` for Kosovo (`XK`) regions.
 * Some `NUTS_NAME` values end with a space (for example `EL3`). Trim them before you compare names.
 * Not every country has every level. For example, Bosnia and Herzegovina (`BA`) has regions at levels 1 and 2 only.
