@@ -34,12 +34,12 @@
   ],
   "resources": [
     {
-      "name": "nuts-rg-60m-2024-4326-levl-1",
-      "path": "data/NUTS_RG_60M_2024_4326_LEVL_1.geojson",
+      "name": "nuts-rg-60m-2027-4326-levl-1",
+      "path": "data/NUTS_RG_60M_2027_4326_LEVL_1.geojson",
       "description": "NUTS level 1 regions as MultiPolygon features, with the country properties repeated on each region.",
       "format": "geojson",
       "mediatype": "application/geo+json",
-      "bytes": 255061,
+      "bytes": 280538,
       "schema": {
         "fields": [
           {
@@ -132,12 +132,12 @@
       }
     },
     {
-      "name": "nuts-rg-60m-2024-4326-levl-2",
-      "path": "data/NUTS_RG_60M_2024_4326_LEVL_2.geojson",
+      "name": "nuts-rg-60m-2027-4326-levl-2",
+      "path": "data/NUTS_RG_60M_2027_4326_LEVL_2.geojson",
       "description": "NUTS level 2 regions as MultiPolygon features, with the country properties repeated on each region.",
       "format": "geojson",
       "mediatype": "application/geo+json",
-      "bytes": 422854,
+      "bytes": 485209,
       "schema": {
         "fields": [
           {
@@ -230,12 +230,12 @@
       }
     },
     {
-      "name": "nuts-rg-60m-2024-4326-levl-3",
-      "path": "data/NUTS_RG_60M_2024_4326_LEVL_3.geojson",
+      "name": "nuts-rg-60m-2027-4326-levl-3",
+      "path": "data/NUTS_RG_60M_2027_4326_LEVL_3.geojson",
       "description": "NUTS level 3 regions as MultiPolygon features, with the country properties repeated on each region.",
       "format": "geojson",
       "mediatype": "application/geo+json",
-      "bytes": 1168062,
+      "bytes": 1353520,
       "schema": {
         "fields": [
           {
