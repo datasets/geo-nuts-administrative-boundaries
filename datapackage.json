@@ -1,7 +1,7 @@
 {
   "name": "geo-nuts-administrative-boundaries",
   "title": "European region boundaries (NUTS)",
-  "description": "Boundaries of Europe's statistical regions at three levels: 115 large regions, 299 middle-sized and 1,345 small ones across 38 countries, with Germany alone holding 400 of the small ones. From Eurostat, as GeoJSON for mapping regional statistics. Non-commercial use only, with the credit \"© EuroGeographics for the administrative boundaries\".",
+  "description": "Boundaries of Europe's statistical regions at three levels: 126 large regions, 341 middle-sized and 1,532 small ones across 39 countries in the 2027 edition, which has the UK back in. From Eurostat, as GeoJSON for mapping regional statistics. Non-commercial use only, with the credit \"© EuroGeographics for the administrative boundaries\".",
   "version": "0.3.0",
   "repository": {
     "type": "git",
@@ -349,10 +349,10 @@
   "views": [
     {
       "name": "map",
-      "title": "Europe's 299 middle-sized statistical regions, from Lapland to Andalusia",
-      "description": "Level 2 regions, 2024 edition, in 38 countries, including Türkiye and the western Balkans but not the UK. Overseas regions such as Guadeloupe are in the file but outside this map. © EuroGeographics for the administrative boundaries.",
+      "title": "Europe's middle-sized statistical regions, from Lapland to Andalusia",
+      "description": "Level 2 regions, 2027 edition, including the UK, Türkiye and the western Balkans. Overseas regions such as Guadeloupe are in the file but outside this map. © EuroGeographics for the administrative boundaries.",
       "resources": [
-        "nuts-rg-60m-2024-4326-levl-2"
+        "nuts-rg-60m-2027-4326-levl-2"
       ],
       "specType": "vega-lite",
       "spec": {
@@ -373,7 +373,7 @@
         "layer": [
           {
             "data": {
-              "url": "https://raw.githubusercontent.com/datasets/geo-nuts-administrative-boundaries/main/data/NUTS_RG_60M_2024_4326_LEVL_2.geojson",
+              "url": "https://raw.githubusercontent.com/datasets/geo-nuts-administrative-boundaries/main/data/NUTS_RG_60M_2027_4326_LEVL_2.geojson",
               "format": {
                 "type": "json",
                 "property": "features"

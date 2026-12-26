@@ -43,6 +43,12 @@ def update_datapackage(list_of_geojson):
                 f"differ from the fields in datapackage.json {sorted(expected)}. "
                 "Update the schema in datapackage.json and the README."
             )
+    # The map names its file too: move it to the new edition, or the page shows an error instead of the map.
+    text = json.dumps(data.get("views", []), ensure_ascii=False)
+    year = re.search(r"_(\d{4})_", list_of_geojson[0])[1]
+    text = re.sub(r"NUTS_RG_60M_\d{4}_", f"NUTS_RG_60M_{year}_", text)
+    text = re.sub(r"nuts-rg-60m-\d{4}-", f"nuts-rg-60m-{year}-", text)
+    data["views"] = json.loads(re.sub(r"\d{4} edition", f"{year} edition", text))
     with open("datapackage.json", "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
         f.write("\n")

@@ -10,6 +10,8 @@ Column definitions and types are in `datapackage.json`.
 
 There is one file for each NUTS level in the `data` folder. The NUTS edition (the year) is part of the file name.
 
+The newest edition is NUTS 2027, which applies from 1 January 2027. Against the 2024 edition it adds the UK, which that one left out, and changes some codes, among them level 2 regions in Belgium, Bulgaria and Norway. Statistics published before 2027 mostly use the 2024 codes, so the 2024 files are kept in the `data` folder as well.
+
 | File | Content |
 |---|---|
 | `data/NUTS_RG_60M_<year>_4326_LEVL_1.geojson` | NUTS level 1 regions |
@@ -74,7 +76,7 @@ pip install -r scripts/requirements.txt
 python scripts/process.py
 ```
 
-The script reads the [GISCO distribution service][gisco-dist], finds the latest NUTS edition, and downloads the level 1, 2 and 3 files (60M, EPSG:4326, region polygons). It writes them to `data` only if all three downloads worked, and updates the file names, paths and sizes in `datapackage.json`.
+The script reads the [GISCO distribution service][gisco-dist], finds the latest NUTS edition, and downloads the level 1, 2 and 3 files (60M, EPSG:4326, region polygons). It writes them to `data` only if all three downloads worked, and updates the file names, paths and sizes in `datapackage.json`, including the file the map uses.
 
 A GitHub workflow (`.github/workflows/actions.yml`) runs the script on the 1st of every month (and on pushes to `main` and on manual runs) and commits the files if they changed. GISCO publishes new files only now and then, so most runs change nothing.
 
