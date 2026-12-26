@@ -8,9 +8,9 @@ Column definitions and types are in `datapackage.json`.
 
 ## Data
 
-There is one file for each NUTS level in the `data` folder. The NUTS edition (the year) is part of the file name.
+The `data` folder has one file for each NUTS level and edition (2024 and 2027). The edition (the year) is part of the file name. `datapackage.json` lists the newest edition.
 
-The newest edition is NUTS 2027, which applies from 1 January 2027. Against the 2024 edition it adds the UK, which that one left out, and changes some codes, among them level 2 regions in Belgium, Bulgaria and Norway. Statistics published before 2027 mostly use the 2024 codes, so the 2024 files are kept in the `data` folder as well.
+The newest edition is NUTS 2027, which applies from 1 January 2027. Against the 2024 edition it adds the UK, which that one left out, and changes some codes, among them level 2 regions in Belgium, Bulgaria and Norway. Statistics that use the 2024 codes need the 2024 files, so those are kept as well.
 
 | File | Content |
 |---|---|
@@ -41,7 +41,7 @@ The country properties (`NAME_*`, `ISO3_CODE`, `SVRG_UN`, `CAPT` and the three `
 ### Known limitations
 
 * **Use is restricted.** GISCO allows these data to be used for non-commercial purposes only, and requires the credit "© EuroGeographics for the administrative boundaries" on any publication that uses them. See License.
-* `MOUNT_TYPE`, `URBN_TYPE` and `COAST_TYPE` are `null` for some regions outside the EU (for example Türkiye and Serbia).
+* `MOUNT_TYPE`, `URBN_TYPE` and `COAST_TYPE` are `null` for every region in the 2027 files, because GISCO has not filled them in yet. The 2024 files have them for most regions.
 * `NAME_FREN`, `NAME_GERM` and `CAPT` are `null` for Kosovo (`XK`) regions.
 * Some `NUTS_NAME` values end with a space (for example `EL3`). Trim them before you compare names.
 * Not every country has every level. For example, Bosnia and Herzegovina (`BA`) has regions at levels 1 and 2 only.
@@ -54,7 +54,7 @@ The country properties (`NAME_*`, `ISO3_CODE`, `SVRG_UN`, `CAPT` and the three `
 * [Eurostat GISCO][gisco-nuts], the territorial units for statistics (NUTS) boundaries, downloaded from the [GISCO distribution service][gisco-dist]: the polygons and all properties. Licence: restricted. Non-commercial use only, with a required credit (see [License](#license)).
 * Boundaries of Türkiye: GISCO's release notes say they were made using [OpenStreetMap][osm] data. Licence: unclear for this repo (see [License](#license)).
 
-Changes made to the source data: the three GeoJSON files (NUTS levels 1, 2 and 3, scale 60M, EPSG:4326, region polygons) are downloaded from GISCO and republished with one change: the top-level `crs` member is removed. All features and properties are otherwise unchanged. The script checks that the properties in the files match the fields listed in `datapackage.json`.
+Changes made to the source data: the GeoJSON files (NUTS levels 1, 2 and 3, scale 60M, EPSG:4326, region polygons) are downloaded from GISCO and republished with one change: the top-level `crs` member is removed. All features and properties are otherwise unchanged. The script checks that the properties in the files match the fields listed in `datapackage.json`.
 
 Not endorsed by, or affiliated with, Eurostat, the European Commission or EuroGeographics.
 

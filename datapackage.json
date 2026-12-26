@@ -29,7 +29,7 @@
     {
       "name": "Eurostat-GISCO-copyright",
       "path": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units",
-      "title": "Eurostat GISCO copyright information. Applies to the three GeoJSON data files. Use of the data is limited to non-commercial purposes, and the source must be acknowledged with the notice \"© EuroGeographics for the administrative boundaries\". For commercial use, contact EuroGeographics."
+      "title": "Eurostat GISCO copyright information. Applies to the GeoJSON data files. Use of the data is limited to non-commercial purposes, and the source must be acknowledged with the notice \"© EuroGeographics for the administrative boundaries\". For commercial use, contact EuroGeographics."
     }
   ],
   "resources": [
