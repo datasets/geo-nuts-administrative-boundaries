@@ -2,7 +2,7 @@
 
 # Geo Boundaries for NUTS administrative levels 1, 2 and 3
 
-Boundaries of the European NUTS regions (Nomenclature of Territorial Units for Statistics) at levels 1, 2 and 3, as GeoJSON polygons, taken from Eurostat GISCO. If you don't know what NUTS are, see the [related Wikipedia article][wiki-nuts].
+Germany is split into 401 small regions, more than a quarter of the total; Turkey, twice its size, has 81. Boundaries of the European NUTS regions (Nomenclature of Territorial Units for Statistics) at levels 1, 2 and 3, as GeoJSON polygons, taken from Eurostat GISCO. If you don't know what NUTS are, see the [related Wikipedia article][wiki-nuts].
 
 Column definitions and types are in `datapackage.json`.
 

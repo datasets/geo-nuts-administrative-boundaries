@@ -1,7 +1,7 @@
 {
   "name": "geo-nuts-administrative-boundaries",
   "title": "European region boundaries (NUTS)",
-  "description": "Boundaries of Europe's statistical regions at three levels: 126 large regions, 341 middle-sized and 1,532 small ones across 39 countries in the 2027 edition, which has the UK back in. From Eurostat, as GeoJSON for mapping regional statistics. Non-commercial use only, with the credit \"© EuroGeographics for the administrative boundaries\".",
+  "description": "Germany is split into 401 small regions, more than a quarter of the total; Turkey, twice its size, has 81. Boundaries of Europe's statistical regions at three levels: 126 large regions, 341 middle-sized and 1,532 small ones across 39 countries in the 2027 edition, which has the UK back in. From Eurostat, as GeoJSON for mapping regional statistics. Non-commercial use only, with the credit \"© EuroGeographics for the administrative boundaries\".",
   "version": "0.3.0",
   "repository": {
     "type": "git",
